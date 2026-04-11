@@ -1,4 +1,4 @@
-package ch02_if_while;
+package ch02_if;
 import java.util.Scanner;
 
 public class Baek_9498_Grade {
