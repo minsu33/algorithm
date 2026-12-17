@@ -2,7 +2,7 @@ package ch02_if;
 
 import java.util.Scanner;
 
-public class Baek_2884_AlarmClock {
+public class Boj_2884_AlarmClock {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

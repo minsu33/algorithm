@@ -1,7 +1,7 @@
 package ch01_input_output;
 import java.util.Scanner;
 
-public class Baek_1008_ADivideB {
+public class Boj_1008_ADivideB {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

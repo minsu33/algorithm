@@ -1,7 +1,7 @@
 package ch01_input_output;
 import java.util.Scanner;
 
-public class Baek_10869_Operation {
+public class Boj_10869_Operation {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

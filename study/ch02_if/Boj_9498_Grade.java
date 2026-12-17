@@ -1,7 +1,7 @@
 package ch02_if;
 import java.util.Scanner;
 
-public class Baek_9498_Grade {
+public class Boj_9498_Grade {
     public static void main(String[] args) {
 
     Scanner sc = new Scanner(System.in);
