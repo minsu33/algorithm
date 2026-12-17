@@ -1,14 +1,15 @@
 package ch01_input_output;
 import java.util.Scanner;
 
-public class Baek_1003_ADivideB {
+public class Baek_1000_APlusB {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        double num1 = sc.nextInt();
-        double num2 = sc.nextInt();
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
 
-        System.out.println(num1 / num2);
+        System.out.println(num1 + num2);
+
     }
 }

@@ -2,7 +2,7 @@ package ch02_if;
 
 import java.util.Scanner;
 
-public class Baek_2525_AiTimer {
+public class Baek_2525_OvenClock {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -24,7 +24,7 @@ public class Baek_2525_AiTimer {
 
         // 더 나은 코드
 
-//        int totalminute = (hour * 60) + minute + sum; > 분으로 다 합침
+//        int totalminute = (hour * 60) + minute + time; > 분으로 다 합침
 //
 //        int finalH = (totalminute / 60) % 24; > 시간 구하기 24시가 넘어가면 0부터 시작하기 위해 24로 나눔
 //        int finalM = totalminute % 60;

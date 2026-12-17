@@ -2,7 +2,7 @@ package ch02_if;
 
 import java.util.Scanner;
 
-public class Back_2884_Timer {
+public class Baek_2884_AlarmClock {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -21,9 +21,8 @@ public class Back_2884_Timer {
             if (hour < 0){
                 hour = 23;
             }
-        else {
+        } else {
             minute -= 45;
-            }
         }
         System.out.printf("%d %d", hour, minute);
     }
